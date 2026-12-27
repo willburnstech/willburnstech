@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -4 58 56" role="img" aria-label="Email">
+  <style>
+    svg { --t: 0s; }
+    .pop { transform-box: fill-box; transform-origin: center; animation: pop .6s cubic-bezier(.2,1.4,.4,1) calc(var(--t) + 0.39s) both; }
+    @keyframes pop { from { opacity: 0; transform: scale(.5); } }
+    .sheen { animation: sheen 5s ease-in-out calc(var(--t) + 0.98s) infinite; }
+    @keyframes sheen { 0% { transform: translateX(-70px); } 16%, 100% { transform: translateX(90px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="c"><circle cx="24" cy="24" r="24"/></clipPath>
+    <linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g class="pop">
+    <circle cx="24" cy="24" r="23.5" fill="#15110F" stroke="#3D3430"/>
+    <g clip-path="url(#c)"><g transform="skewX(-20)"><rect class="sheen" width="34" height="48" fill="url(#s)" transform="translate(-70 0)"/></g></g>
+    <g transform="translate(13 13) scale(.9167)"><g fill="none" stroke="#FAF7F5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></g></g>
+  </g>
+</svg>

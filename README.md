@@ -1,40 +1,12 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=200&section=header&text=Hey,%20I'm%20Will%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Business%20and%20Startups%20in%20Tech%20|%20Com%20Sci%20Major&descAlignY=55&descSize=18)
+<p align="center">
+  <a href="https://aibro.com.au"><img src="assets/hero.svg" width="100%" alt="Hey, I’m Will. AI Bro. AI engineer and consultant, founding dev at Tax Guru, based on the Gold Coast, Australia."></a>
+</p>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Director+%40+Automate+Wise+%F0%9F%9A%80;Lead+Dev+%40+Tax+Guru+AI+%F0%9F%A4%96;CS+%40+Griffith+University+%F0%9F%8E%93)](https://git.io/typing-svg)
-
-<br/>
-
-[![Portfolio Site](https://img.shields.io/badge/Portfolio-58a6ff?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPGxpbmUgeDE9IjIiIHkxPSIxMiIgeDI9IjIyIiB5Mj0iMTIiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4K)](https://willburns.tech/)
-[![Profile Views](https://komarev.com/ghpvc/?username=willburnstech&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/willburnstech)
-
-</div>
-
----
-
-## 🧠 About Me
-
-```yaml
-name: Will Burns
-location: Gold Coast, Australia
-education: Computer Science @ Griffith University (Algorithms & Computing + Data Science & Artificial Intelligence)
-roles:
-  - Director @ Automate Wise — AI Consulting and Implementation Partner
-  - Lead Dev @ Tax Guru AI — AI-powered tax tool
-interests: [Tech, Entrepreneurship, Fitness]
-currently_building: AI for Tax, Marketing, Voice and more
-```
-
----
-
-<div align="center">
-
-### 💬 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjUgMHoiLz48L3N2Zz4K)](https://www.linkedin.com/in/willburnstech/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIiIHk9IjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNiIgcng9IjIiLz48cG9seWxpbmUgcG9pbnRzPSIyMiw2IDEyLDEzIDIsNiIvPjwvc3ZnPgo%3D)](mailto:willburns@automatewise.agency)
-
-</div>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=120&section=footer)
+<p align="center">
+  <a href="https://aibro.com.au"><img src="assets/btn-inquiries.svg" height="56" alt="Business inquiries"></a>
+  <br>
+  <a href="https://www.linkedin.com/in/willburnstech/"><img src="assets/icon-linkedin.svg" height="56" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/aibro.md"><img src="assets/icon-instagram.svg" height="56" alt="Instagram"></a>
+  <a href="https://www.youtube.com/@willaibro"><img src="assets/icon-youtube.svg" height="56" alt="YouTube"></a>
+  <a href="mailto:info@aibro.com.au"><img src="assets/icon-email.svg" height="56" alt="Email"></a>
+</p>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -4 228 56" role="img" aria-label="Business inquiries">
+  <style>
+    svg { --t: 0s; }
+    .sheen { animation: sheen 5s ease-in-out var(--t) infinite; }
+    @keyframes sheen { 0% { transform: translateX(-100px); } 24%, 100% { transform: translateX(278px); } }
+    .nudge { animation: nudge 5s ease-in-out var(--t) infinite; }
+    @keyframes nudge { 0%, 14%, 100% { transform: translate(0,0); } 7% { transform: translate(3px,-3px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="c"><rect width="228" height="48" rx="24"/></clipPath>
+    <linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="228" height="48" rx="24" fill="#FE5101"/>
+  <g clip-path="url(#c)"><g transform="skewX(-20)"><rect class="sheen" width="64" height="48" fill="url(#s)" transform="translate(-100 0)"/></g></g>
+  <text x="28" y="29.5" textLength="146" font-family="Inter,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#000">Business inquiries</text>
+  <path class="nudge" d="M184 29 194 19M185.5 18.5h9V27.5" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
